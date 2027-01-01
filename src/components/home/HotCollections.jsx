@@ -4,6 +4,7 @@ import OwlCarousel from "react-owl-carousel";
 import { Link } from "react-router-dom";
 import Skeleton from "../UI/Skeleton";
 
+
 const carouselOptions = {
   className: "owl-theme",
   items: 4,
